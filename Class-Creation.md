@@ -41,9 +41,9 @@ Level: Advancements Gained
 Class determines your base amount of hit points, as well as the scaling the character receives per level. There are three values to choose from.
 
 ```
-High MaxHP = (LVL + 1) * (12 + CON)
-Med  MaxHP = (LVL + 1) * (11 + CON)
-Low  MaxHP = (LVL + 1) * (10 + CON)
+High MaxHP = (LVL + 2) * (12 + CON)
+Med  MaxHP = (LVL + 2) * (11 + CON)
+Low  MaxHP = (LVL + 2) * (10 + CON)
 ```
 
 Deciding which value a class should use should largely be dependent on its combat patterns and how often it expects to take damage. For instance, a martial class that frequently partakes in close-range combat may be best to take the High pool.
