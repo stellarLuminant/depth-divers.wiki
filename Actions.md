@@ -28,6 +28,9 @@ Expend 1 action to move up to your movement speed.
 ### Step
 Expend 1 action to move 1m without provoking reactions.
 
+### Leap
+Expend 1 action to leap horizontally up to 1.5 + (Movement speed/3) Meters.
+
 ## Item actions
 
 ### Interact / Use Item
