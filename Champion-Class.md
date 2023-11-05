@@ -12,7 +12,7 @@ Below is a table of the expected features gained each level for the champion cla
 Level: Advancements Gained
     1: Champion Stances                               
     2: Relay Tactics and Displacing Strike,         Pick Side Kit,        Expertise +1
-    3: Knockdown and Precise Finishers,                               
+    3: Knockdown and Precise Finishers                               
     4: Pick Side Kit,        Ability Damage x2,    
     5: Improve Core Kit 1/3, Alteration,           Expertise +2
     6: Pick Side Kit,                              
@@ -26,7 +26,7 @@ Level: Advancements Gained
 
 ### Hit Points
 
-The champion fights up close in personal but is light on their feet and not built as sturdy are more traditional martial fighters. 
+The champion fights up close and personal but is light on their feet and not built as sturdy are more traditional martial fighters. 
 This class has (level + 2) * (11 + Con) Hitpoints.
 
 ### Expertise
